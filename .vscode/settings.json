@@ -1,0 +1,6 @@
+{
+    "Lua.diagnostics.globals": [
+        "wait",
+        "func_UPDATECOROUTINE"
+    ]
+}

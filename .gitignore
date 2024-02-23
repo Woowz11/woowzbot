@@ -3,5 +3,6 @@ luvit.exe
 luvi.exe
 token.txt
 deps
+data
 discordia.log
 gateway.json

@@ -4,13 +4,20 @@ local client = discordia.Client()
 
 local botheart = require("./botheart")
 local botbrain = require("./botbrain")
+local boteyes = require("./boteyes")
+local libbary = require("./libbary")
 
 client:on("ready", function()
-    client:setGame("Hello!!!! i am bot bitches!")
+    libbary.client = client
+    botheart.Start()
 end)
 
 client:on("messageCreate",function(message) 
 	botheart.ChatWritten(message)
+end)
+
+client:on("messageUpdate",function(message) 
+	botheart.ChatEdited(message)
 end)
 
 local file = io.open("./token.txt")
